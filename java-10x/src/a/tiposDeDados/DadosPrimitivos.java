@@ -1,6 +1,6 @@
-package tiposDeDados;
+package a.tiposDeDados;
 
-public class dadosPrimitivos {
+public class DadosPrimitivos {
 
     public static void main(String[] args) {
 
